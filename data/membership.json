@@ -1,0 +1,25 @@
+{
+  "tiers": [
+    {
+      "name": "Club Team Member",
+      "yearly": 390,
+      "monthly": 38,
+      "benefits": [
+        "Free Open Play (7 days a week)",
+        "Lesson Discount (Private and Group)",
+        "Pro Shop Discount (5% off all equipment)",
+        "Free League Coaching",
+        "Contact office for details"
+      ]
+    },
+    {
+      "name": "Non-Team Member",
+      "yearly": 45,
+      "monthly": null,
+      "benefits": [
+        "Access to programs and day passes",
+        "Eligible to book lessons"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "coaches": [
+    { "name": "Andrew Liu", "role": "Coach", "photo": "/images/andrew.jpg", "bio": "Bio coming soon." },
+    { "name": "Mamtii Soudagar", "role": "Coach", "photo": "/images/mamtii.jpg", "bio": "Bio coming soon." },
+    { "name": "Yuan-Yu Wu", "role": "Coach", "photo": "/images/ethan.jpg", "bio": "Bio coming soon." },
+    { "name": "Max Zhang", "role": "Coach", "photo": "/images/max.jpg", "bio": "Bio coming soon." },
+    { "name": "Jabari Jourdan-Ali", "role": "Coach", "photo": "/images/jabari.jpg", "bio": "Bio coming soon." }
+  ]
+}

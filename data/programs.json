@@ -1,0 +1,34 @@
+{
+  "programs": [
+    {
+      "name": "Open Play",
+      "price": "Included for Team Members; Day Pass for Non-Team Members (see Membership)",
+      "duration": "All day during open hours",
+      "capacity": "Varies"
+    },
+    {
+      "name": "Private Lesson (Best Coach)",
+      "price": "Single $80–$85/hr; 10x $750–$800 (Non-Team); 10x $700–$740 (Team)",
+      "duration": "1 hour",
+      "capacity": "1"
+    },
+    {
+      "name": "Private Lesson (Head Coach)",
+      "price": "Single $90/hr; 10x $850 (Non-Team); 10x $800 (Team)",
+      "duration": "1 hour",
+      "capacity": "1"
+    },
+    {
+      "name": "Group Lesson",
+      "price": "Drop-in $65; 4x $240; 8x $450; 12x $640; 16x $810",
+      "duration": "2 hours per class",
+      "capacity": "Varies"
+    },
+    {
+      "name": "Leagues",
+      "price": "Included league coaching for Team Members",
+      "duration": "Seasonal",
+      "capacity": "Varies"
+    }
+  ]
+}
