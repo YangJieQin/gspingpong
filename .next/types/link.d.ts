@@ -35,9 +35,9 @@ declare namespace __next_route_internal_types__ {
     | `/${SafeSlug<T>}`
     | `/${SafeSlug<T>}/about`
     | `/${SafeSlug<T>}/contact`
-    | `/${SafeSlug<T>}/open-play`
     | `/${SafeSlug<T>}/membership`
     | `/${SafeSlug<T>}/team`
+    | `/${SafeSlug<T>}/open-play`
     | `/${SafeSlug<T>}/training`
 
   type RouteImpl<T> = 

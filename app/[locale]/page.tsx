@@ -6,25 +6,42 @@ import programs from '@/data/programs.json'
 import site from '@/data/site.json'
 import { getDict, type Locale } from '@/lib/i18n'
 import Link from 'next/link'
+import hero from '@/data/hero.json'
+import HeroCarousel from '@/components/HeroCarousel'
 
 export default function Home({ params }:{ params: { locale: Locale }}) {
   const t = getDict(params.locale)
+  const slides = hero.images
+
   return (
     <>
-      {/* Hero with split background */}
+      {/* HERO (blue gradient) */}
       <section className="relative">
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-primary to-secondary" aria-hidden />
-        <div className="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
-          <div className="text-white">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">{t.hero.title}</h1>
-            <p className="mt-4 text-lg opacity-90">{t.hero.subtitle}</p>
-            <div className="mt-6 flex gap-3">
-              <Link href={`/${params.locale}/training`} className="inline-block bg-white text-primary rounded-btn px-5 h-12 leading-[48px] font-medium focus-visible:outline-primary">{t.hero.ctaPrimary}</Link>
-              <Link href={`/${params.locale}/membership`} className="inline-block border border-white text-white rounded-btn px-5 h-12 leading-[48px] font-medium">{t.hero.ctaSecondary}</Link>
+
+        {/* Set the total hero height here */}
+        <div className="max-w-6xl mx-auto px-4">
+          <div
+            className="
+              grid md:grid-cols-12 gap-8 items-center
+              py-10 md:py-14
+            "
+            style={{ minHeight: '560px' }}  // ← controls overall hero height
+          >
+            {/* Left copy = 5/12 */}
+            <div className="text-white md:col-span-5">
+              <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">{t.hero.title}</h1>
+              <p className="mt-4 text-lg opacity-90">{t.hero.subtitle}</p>
+              <div className="mt-6 flex gap-3">
+                <Link href={`/${params.locale}/training`} className="inline-block bg-white text-primary rounded-btn px-5 h-12 leading-[48px] font-medium focus-visible:outline-primary">{t.hero.ctaPrimary}</Link>
+                <Link href={`/${params.locale}/membership`} className="inline-block border border-white text-white rounded-btn px-5 h-12 leading-[48px] font-medium">{t.hero.ctaSecondary}</Link>
+              </div>
             </div>
-          </div>
-          <div className="relative rounded-container overflow-hidden shadow-card">
-            <Image src="/images/hero.jpg" alt="Players training at Golden State Ping Pong" width={960} height={640} priority />
+
+            {/* Right carousel = 7/12; fill full hero height */}
+            <div className="md:col-span-7 h-[360px] md:h-full">
+              <HeroCarousel slides={slides} intervalMs={hero.intervalMs || 4500} />
+            </div>
           </div>
         </div>
       </section>

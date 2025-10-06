@@ -28,7 +28,7 @@ export default function SiteHeader({ locale, t }: { locale: Locale; t: any }) {
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/70 border-b">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
         <Link href={`/${locale}`} className="flex items-center gap-3">
-          <Image src="/images/logo.svg" alt="Golden State Ping Pong" width={36} height={36} />
+          <Image src="/images/logo.jpg" alt="Golden State Ping Pong" width={36} height={36} />
           <span className="font-semibold tracking-wide">Golden State Ping Pong</span>
         </Link>
 

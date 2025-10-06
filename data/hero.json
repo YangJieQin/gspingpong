@@ -1,0 +1,8 @@
+{
+  "images": [
+    { "src": "/images/hero.jpg", "alt": "Players warming up at Golden State Ping Pong" },
+    { "src": "/images/hero2.jpg", "alt": "Coach leading a group lesson" },
+    { "src": "/images/hero3.jpg", "alt": "League night match in progress" }
+  ],
+  "intervalMs": 4500
+}
