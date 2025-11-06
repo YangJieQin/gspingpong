@@ -1,0 +1,29 @@
+{
+  "coaches": [
+    {
+      "name": "Jabari Jourdan-Ali",
+      "singleSession": { "nonTeam": { "oneHour": 85, "halfHour": 52, "fortyFiveMin": 70 }, "team": { "oneHour": 80, "halfHour": 48, "fortyFiveMin": 65 } },
+      "tenPack":        { "nonTeam": { "oneHour": 825, "halfHour": 500, "fortyFiveMin": 675 }, "team": { "oneHour": 775, "halfHour": 465, "fortyFiveMin": 625 } },
+      "tenPackWithGroup": { "oneHour": 750, "halfHour": 445, "fortyFiveMin": 600 }
+    },
+    {
+      "name": "Max Zhang",
+      "singleSession": { "nonTeam": { "oneHour": 85, "halfHour": 52, "fortyFiveMin": 70 }, "team": { "oneHour": 80, "halfHour": 48, "fortyFiveMin": 65 } },
+      "tenPack":        { "nonTeam": { "oneHour": 825, "halfHour": 500, "fortyFiveMin": 675 }, "team": { "oneHour": 775, "halfHour": 465, "fortyFiveMin": 625 } },
+      "tenPackWithGroup": { "oneHour": 750, "halfHour": 445, "fortyFiveMin": 600 }
+    },
+    {
+      "name": "Mamtii Soudagar",
+      "singleSession": { "nonTeam": { "oneHour": 85, "halfHour": 52, "fortyFiveMin": 70 }, "team": { "oneHour": 80, "halfHour": 48, "fortyFiveMin": 65 } },
+      "tenPack":        { "nonTeam": { "oneHour": 825, "halfHour": 500, "fortyFiveMin": 675 }, "team": { "oneHour": 775, "halfHour": 465, "fortyFiveMin": 625 } },
+      "tenPackWithGroup": { "oneHour": 750, "halfHour": 445, "fortyFiveMin": 600 }
+    },
+    {
+      "name": "Yuan-Yu Wu",
+      "singleSession": { "nonTeam": { "oneHour": 90, "halfHour": 55, "fortyFiveMin": 75 }, "team": { "oneHour": 85, "halfHour": 50, "fortyFiveMin": 70 } },
+      "tenPack":        { "nonTeam": { "oneHour": 875, "halfHour": 525, "fortyFiveMin": 700 }, "team": { "oneHour": 825, "halfHour": 485, "fortyFiveMin": 650 } },
+      "tenPackWithGroup": { "oneHour": 800, "halfHour": 450, "fortyFiveMin": 625 }
+    }
+  ],
+  "units": { "oneHour": "1 hour", "halfHour": "30 minutes", "fortyFiveMin": "45 minutes" }
+}

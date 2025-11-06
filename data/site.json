@@ -8,5 +8,19 @@
     "instagram": "https://www.instagram.com/goldenstatettllc/",
     "facebook": "https://www.facebook.com/liu.yanzhe/",
     "xhs": "https://xhslink.com/m/4QKcuPzJQeh"
+  },
+  "nav": {
+    "items": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Training", "href": "/training" },
+      { "label": "Open Play", "href": "/open-play" },
+      { "label": "The Team", "href": "/team" },
+      { "label": "Membership", "href": "/membership" },
+      { "label": "Summer Camp", "href": "/camp" },
+      { "label": "Policies", "href": "/policies" },
+      { "label": "Contact", "href": "/contact" }
+    ]
   }
 }
+

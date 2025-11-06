@@ -1,0 +1,17 @@
+{
+  "window": "11/7/2025 – 1/25/2026",
+  "plans": [
+    { "name": "Beginner Weekend", "frequency": "Once a week", "duration": "2 hours / class", "totalClasses": 12, "price": 780 },
+    { "name": "Intermediate", "frequency": "Twice a week", "duration": "2 hours / class", "totalClasses": 24, "price": 1480 },
+    { "name": "Advanced", "frequency": "Twice a week", "duration": "2 hours / class", "totalClasses": 24, "price": 1480 },
+    { "name": "Mini Group (1:2) — Drop-in", "frequency": "As scheduled", "duration": "1 hour", "price": 55 },
+    { "name": "Mini Group (1:2) — 4 pack", "frequency": "Once a week", "duration": "1 hour / class", "totalClasses": 4, "price": 200 }
+  ],
+  "policy": [
+    "Notify coach at least 24 hours in advance to take leave; otherwise counted as absence and cannot be made up.",
+    "All course packages are fixed-term and must be completed within 12 weeks; no refunds/extensions.",
+    "Please apply for make-up time in the club system.",
+    "Payment methods: Cash, Checks, Zelle, Venmo, PayPal.",
+    "Two kids = 60-minute training. Three kids = 90-minute training. Four or more kids = 2 hours."
+  ]
+}

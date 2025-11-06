@@ -1,36 +1,28 @@
 {
-  "payment": {
-    "title": "Payment",
-    "items": [
-      "Please pay within 24 hours of receiving the invoice.",
-      "Drop a check/cash to the office or send through Zelle/Venmo.",
-      "If paying by Zelle/Venmo, please write your child's name in the memo.",
-      "Zelle: liuyanzhe715@gmail.com",
-      "Venmo: @Liu-Yanzhe",
-      "Check title: Golden State TT LLC"
-    ]
-  },
-  "refund": {
-    "title": "Refund",
-    "items": [
-      "Package purchase is refundable only if Cancelation Policy is followed.",
-      "Refund is calculated based on the number of package lessons taken.",
-      "A $20 processing fee will be deducted from the refund.",
-      "You can only apply for a refund within one week after payment."
-    ]
-  },
-  "cancellation": {
-    "title": "Cancellation",
-    "items": [
-      "12 hours advance notice is required.",
-      "If a training session is canceled less than 12 hours before it begins, the normal class fee will be charged."
-    ]
-  },
-  "makeup": {
-    "title": "Make up",
-    "items": [
-      "Private lesson requires 12 hours advance notice.",
-      "For group see Group Lesson Policy."
-    ]
-  }
+  "payment": [
+    "Please pay within 24 hours of receiving the invoice.",
+    "Drop a check or cash to the office, or send via Zelle/Venmo (write your child's name in the memo).",
+    "Venmo: @Liu-Yanzhe. Zelle: liuyanzhe715@gmail.com.",
+    "Check title: Golden State TT LLC."
+  ],
+  "refund": [
+    "Package purchase is refundable only if the Cancellation Policy is followed.",
+    "Refund is calculated based on the number of package lessons taken.",
+    "A $20 processing fee will be deducted from the refund.",
+    "You can only apply for a refund within one week after payment."
+  ],
+  "cancellation": [
+    "12 hours advance notice is required.",
+    "If a training session is canceled less than 12 hours before it begins, the normal class fee will be charged."
+  ],
+  "makeup": [
+    "Private lesson requires 12 hours advance notice.",
+    "For group lessons see Group Lesson Policy."
+  ],
+  "training": [
+    "No parents are allowed to come into the court to pick up balls.",
+    "No parents are allowed to coach the kids during the lesson.",
+    "No private or group lessons are allowed to be taken by anyone else."
+  ],
+  "note": "The final interpretation right belongs to Golden State TT LLC."
 }

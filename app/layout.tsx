@@ -24,9 +24,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${mont.variable} ${robo.variable}`}>
-      <body className="bg-neutralLight text-neutralDark antialiased">
+      {/* bg-neutral-50 gives a soft paper tone site-wide */}
+      <body className="bg-neutral-50 text-neutralDark antialiased">
         {children}
       </body>
     </html>
   )
 }
+

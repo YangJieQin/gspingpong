@@ -14,8 +14,8 @@ const dict = {
       contact: 'Contact'
     },
     hero: {
-      title: 'Train. Compete. Have Fun.',
-      subtitle: 'Milpitas ping pong community — open play, coaching, and leagues.',
+      title: `Golden State\nPing Pong`,
+      subtitle: 'Milpitas Ping Pong community. We offer group training, private lessons, and open play for all levels!',
       ctaPrimary: 'See Schedule',
       ctaSecondary: 'Join the Club'
     },

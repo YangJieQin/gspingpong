@@ -1,0 +1,27 @@
+{
+  "year": 2025,
+  "options": [
+    { "name": "Full Day", "time": "9:00 AM – 4:30 PM", "pricePerWeek": 599 },
+    { "name": "Half Day (Morning)", "time": "9:00 AM – 12:00 PM", "pricePerWeek": 375 },
+    { "name": "Half Day (Afternoon)", "time": "1:30 PM – 4:30 PM", "pricePerWeek": 375 }
+  ],
+  "dropIn": [
+    { "name": "Full Day", "pricePerDay": 150 },
+    { "name": "Half Day (Morning)", "pricePerDay": 80 },
+    { "name": "Half Day (Afternoon)", "pricePerDay": 80 }
+  ],
+  "fees": [
+    "Lunch Fee: $12/day or $60/week",
+    "Extended Care 4:30 PM – 6:00 PM: Free"
+  ],
+  "promo": [
+    "Sign up before 5/20: $20 off per full week; $10 off per half week (stackable across multiple weeks).",
+    "Register for a whole week to get a free Golden State Team T-shirt."
+  ],
+  "weeks": [
+    "Week1 (6/2–6/6)", "Week2 (6/9–6/13)", "Week3 (6/16–6/20)",
+    "Week4 (6/23–6/27)", "Week5 (6/30–7/4)", "Week6 (7/7–7/11)",
+    "Week7 (7/14–7/18)", "Week8 (7/21–7/25)", "Week9 (7/28–8/1)",
+    "Week10 (8/4–8/8)", "Week11 (8/11–8/15)"
+  ]
+}

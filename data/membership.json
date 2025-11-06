@@ -21,5 +21,14 @@
         "Eligible to book lessons"
       ]
     }
-  ]
+  ],
+  "dropIn": 10,
+  "monthly": 50,
+  "familyMonthly": 75,
+  "annual": 450,
+  "familyAnnual": 600,
+  "weekdayDaytimePass": { "label": "Weekday 9:00 AM – 3:00 PM (Monthly)", "price": 300 },
+  "youthAnnual": 375,
+  "seniorAnnual": 375,
+  "note": "Youth: 18 and under. Senior: 65 and older."
 }

@@ -1,9 +1,9 @@
 {
   "pages": {
-    "/[locale]/(routes)/team/page": [
+    "/[locale]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/[locale]/(routes)/team/page.js"
+      "static/chunks/app/[locale]/page.js"
     ],
     "/[locale]/layout": [
       "static/chunks/webpack.js",
@@ -21,11 +21,6 @@
       "static/css/app/layout.css",
       "static/chunks/app/layout.js"
     ],
-    "/[locale]/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/[locale]/page.js"
-    ],
     "/[locale]/(routes)/about/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
@@ -41,6 +36,11 @@
       "static/chunks/main-app.js",
       "static/chunks/app/[locale]/(routes)/open-play/page.js"
     ],
+    "/[locale]/(routes)/team/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/[locale]/(routes)/team/page.js"
+    ],
     "/[locale]/(routes)/membership/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
@@ -50,11 +50,6 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/[locale]/(routes)/contact/page.js"
-    ],
-    "/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/page.js"
     ]
   }
 }

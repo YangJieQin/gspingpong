@@ -168,7 +168,7 @@ eval(__webpack_require__.ts("__webpack_require__.r(__webpack_exports__);\n/* har
 /***/ (function(module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
-module.exports = /*#__PURE__*/JSON.parse('{"name":"Golden State Ping Pong","shortName":"GSPP","address":"1364 Minnis Cir, Milpitas, CA 95035","phone":"415-430-8812","email":"goldenstatetabletennis@gmail.com","socials":{"instagram":"https://www.instagram.com/goldenstatettllc/","facebook":"https://www.facebook.com/liu.yanzhe/","xhs":"https://xhslink.com/m/4QKcuPzJQeh"}}');
+module.exports = /*#__PURE__*/JSON.parse('{"name":"Golden State Ping Pong","shortName":"GSPP","address":"1364 Minnis Cir, Milpitas, CA 95035","phone":"415-430-8812","email":"goldenstatetabletennis@gmail.com","socials":{"instagram":"https://www.instagram.com/goldenstatettllc/","facebook":"https://www.facebook.com/liu.yanzhe/","xhs":"https://xhslink.com/m/4QKcuPzJQeh"},"nav":{"items":[{"label":"Home","href":"/"},{"label":"About","href":"/about"},{"label":"Training","href":"/training"},{"label":"Open Play","href":"/open-play"},{"label":"The Team","href":"/team"},{"label":"Membership","href":"/membership"},{"label":"Summer Camp","href":"/camp"},{"label":"Policies","href":"/policies"},{"label":"Contact","href":"/contact"}]}}');
 
 /***/ })
 

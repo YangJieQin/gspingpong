@@ -1,7 +1,8 @@
 {
-  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/(routes)/open-play/page": "app/[locale]/(routes)/open-play/page.js",
   "/[locale]/(routes)/team/page": "app/[locale]/(routes)/team/page.js",
   "/[locale]/(routes)/contact/page": "app/[locale]/(routes)/contact/page.js",
+  "/[locale]/(routes)/training/page": "app/[locale]/(routes)/training/page.js",
   "/[locale]/(routes)/membership/page": "app/[locale]/(routes)/membership/page.js",
   "/[locale]/(routes)/about/page": "app/[locale]/(routes)/about/page.js"
 }

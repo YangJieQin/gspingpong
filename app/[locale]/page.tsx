@@ -63,10 +63,12 @@ export default function Home({ params }:{ params: { locale: Locale }}) {
       </section>
 
       {/* Schedule */}
-      <section className="my-16">
+      <section className="py-16 bg-[rgba(0,184,169,0.06)]">
         <div className="max-w-6xl mx-auto px-4">
           <SectionHeader title="Club Hours" subtitle="Visit during open play or book a lesson." />
-          <ScheduleTable />
+          <div className="bg-white rounded-card border shadow-card p-4">
+            <ScheduleTable />
+          </div>
         </div>
       </section>
 

@@ -1,0 +1,9 @@
+{
+  "sessions": [
+    { "title": "Beginner & Amateur — With Coach", "day": "Wednesday", "time": "8:00 PM – 9:30 PM", "price": 20, "unit": "per person" },
+    { "title": "Beginner & Amateur — Open Play (No Coach)", "day": "Tuesday", "time": "8:00 PM – 10:00 PM", "price": 8, "unit": "per person" },
+    { "title": "Advanced — With Coach", "day": "Saturday", "time": "2:30 PM – 4:30 PM", "price": 65, "unit": "per person" },
+    { "title": "Advanced — With Coach", "day": "Sunday", "time": "2:30 PM – 4:30 PM", "price": 65, "unit": "per person" }
+  ],
+  "registration": "Join the Golden State Ping Pong WeChat group and register each time (ask Coach Andrew)."
+}
